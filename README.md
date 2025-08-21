@@ -40,9 +40,9 @@ Sıcaklık, nem, karbondioksit ve karbonmonoksit seviyelerinin anlık durumunu g
 Uygulama, belirli hayvanlar için ideal çevresel koşulların dışına çıkıldığında uyarı verir.
 Ekran Görüntüleri
 ![image](https://github.com/YazilimMuh/MobilApp/assets/104653734/b5a27db9-0820-4695-92e5-3a70c97933ee)
+<img width="591" height="415" alt="336223569-a8cd5987-13fc-47c0-bd6d-cb90b1ff61fb" src="https://github.com/user-attachments/assets/fbe6d697-83eb-4eec-8f86-bdd38eb3c4ea" />
+![334192216-bfe8b42a-622f-485c-be1c-d53742d3f2d3](https://github.com/user-attachments/assets/f704247b-e98b-4a72-98ac-a74b619fec31)
 
-Lisans
-Bu proje MIT Lisansı ile lisanslanmıştır. Daha fazla bilgi için LICENSE dosyasına bakın.
 
 Katkıda Bulunma
 Katkıda bulunmak isterseniz, lütfen bir pull request gönderin ya da bir issue açın. Her türlü geri bildirim ve katkı değerlidir.
